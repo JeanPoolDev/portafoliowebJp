@@ -1,9 +1,10 @@
-import { Navbar } from "@components";
+import { Dock, Navbar } from "@components";
 
 const App = () => {
   return (
     <main>
       <Navbar />
+      <Dock />
     </main>
   )
 }
